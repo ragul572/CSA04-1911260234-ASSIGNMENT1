@@ -1,2 +1,4 @@
-# CSA04-1911260234-ASSIGNMENT1
-Operating Systems CO1 Assignment
+# Task 01
+
+See the main assignment report for the evaluation, design justification and complexity analysis.
+

@@ -1,0 +1,7 @@
+Build complete.\nTask10/process_thread_bench.c: In function ‘main’:
+Task10/process_thread_bench.c:18:2: warning: this ‘for’ clause does not guard... [-Wmisleading-indentation]
+   18 |  for(int i=0;i<tm;i++)pthread_join(t[i],NULL);clock_gettime(CLOCK_MONOTONIC,&b);
+      |  ^~~
+Task10/process_thread_bench.c:18:47: note: ...this statement, but the latter is misleadingly indented as if it were guarded by the ‘for’
+   18 |  for(int i=0;i<tm;i++)pthread_join(t[i],NULL);clock_gettime(CLOCK_MONOTONIC,&b);
+      |                                               ^~~~~~~~~~~~~

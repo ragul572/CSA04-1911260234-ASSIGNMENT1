@@ -1,0 +1,2 @@
+Remote/cloud adaptation
+Home sensors run a small embedded RTOS with local threshold alarms and store-and-forward buffering. Internet transport uses mutually authenticated TLS, device certificates, sequence numbers and replay protection. The cloud records platform is a distributed service across availability zones, with encrypted databases, tenant isolation, role-based access, audit trails, backups and tested disaster recovery. Remote readings are asynchronous; the local bedside alarm path remains independent of cloud connectivity.
