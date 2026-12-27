@@ -1,0 +1,2 @@
+Build complete.\n\n[TASK 5]\nSmart hospital syscall demonstration\n\n[TASK 6]\nbuffer 1 bytes: 10001 read() calls\nbuffer 512 bytes: 21 read() calls\nbuffer 4096 bytes: 4 read() calls\n\n[TASK 7]\nshell: running job 1\n42
+job 1 exit status 0\nshell: running job 2\njob 2 exit status 3\n\n[TASK 9]\nmmap copied 10000 bytes\n\n[TASK 10]\nfork+wait: 1000 processes in 0.275255 seconds\npthread create+join: 1000 threads in 0.104606 seconds\n

@@ -1,0 +1,2 @@
+strace executable detected: NO - install with sudo apt install strace
+Suggested command: strace -c -e trace=read,write ./Task06/copybench

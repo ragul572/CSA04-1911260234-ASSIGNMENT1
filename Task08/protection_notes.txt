@@ -1,0 +1,5 @@
+Hardware protection demonstration notes
+- A process executes ordinary instructions in user mode. A system-call trap enters kernel mode.
+- Only the kernel can modify page tables, mask selected interrupts, or execute other privileged operations.
+- MMU page permissions isolate address spaces; an invalid access causes a fault handled by the kernel.
+- A timer interrupt returns control to the scheduler, preventing an ordinary task from monopolising the CPU.

@@ -1,0 +1,7 @@
+Environment,Priority 1,Priority 2,Priority 3,Reason
+Bedside monitors,Deadline <=10ms,Reliability,Integrity/security,Missed alarm risks patient harm
+Handheld tablets,Battery life,Security,Usability,Shift-long mobile clinical access
+Doctor workstations,Security,Interactive response,Availability,Confidential records and workflow
+Database cluster,Availability/durability,Security,Throughput,Patient record service must remain online
+MRI imaging server,Throughput,Memory bandwidth,Availability,Parallel large-image processing
+Hospital links,Confidentiality/integrity,Availability,Latency,Secure cross-site exchange
